@@ -5,35 +5,35 @@
 ---
 
 # HYPERLIQUID REAL-TIME FUNDING YIELD REPORT ⚡
-*Cập nhật tự động lúc 2026-12-18 21:27:46 - Heo đi bộ Quant Engine*
+*Cập nhật tự động lúc 2026-12-19 03:16:39 - Heo đi bộ Quant Engine*
 
 | Tài sản | APR Hàng Năm | Lãi Giờ (Hourly) | Giá Oracle | Volume 24h | Chiến lược Thu Tiền |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **NOT** | **-541.0%** | -0.0618% | $0.00 | $1,006,449 | 🔵 LONG PERP (Nhận lãi) |
-| **MEME** | **-422.2%** | -0.0482% | $0.00 | $414,848 | 🔵 LONG PERP (Nhận lãi) |
-| **RUNE** | **-307.6%** | -0.0351% | $0.45 | $655,819 | 🔵 LONG PERP (Nhận lãi) |
-| **kLUNC** | **-270.1%** | -0.0308% | $0.04 | $215,074 | 🔵 LONG PERP (Nhận lãi) |
-| **XTEN** | **+207.6%** | +0.0237% | $0.18 | $5,111,355 | 🟢 SHORT PERP (Nhận lãi) |
-| **INIT** | **-136.3%** | -0.0156% | $0.26 | $6,658,758 | 🔵 LONG PERP (Nhận lãi) |
-| **TRUMP** | **-101.3%** | -0.0116% | $0.77 | $4,554,427 | 🔵 LONG PERP (Nhận lãi) |
-| **CC** | **-94.4%** | -0.0108% | $0.08 | $564,972 | 🔵 LONG PERP (Nhận lãi) |
-| **APE** | **-67.2%** | -0.0077% | $0.05 | $807,327 | 🔵 LONG PERP (Nhận lãi) |
-| **SYRUP** | **+60.2%** | +0.0069% | $0.07 | $256,063 | 🟢 SHORT PERP (Nhận lãi) |
+| **NOT** | **-550.0%** | -0.0628% | $0.00 | $388,812 | 🔵 LONG PERP (Nhận lãi) |
+| **INIT** | **-228.9%** | -0.0261% | $0.28 | $5,117,700 | 🔵 LONG PERP (Nhận lãi) |
+| **GALA** | **-150.3%** | -0.0172% | $0.00 | $3,470,673 | 🔵 LONG PERP (Nhận lãi) |
+| **kFLOKI** | **-84.9%** | -0.0097% | $0.02 | $7,081,037 | 🔵 LONG PERP (Nhận lãi) |
+| **STX** | **-69.6%** | -0.0079% | $0.20 | $871,136 | 🔵 LONG PERP (Nhận lãi) |
+| **WLFI** | **-61.6%** | -0.0070% | $0.01 | $2,309,016 | 🔵 LONG PERP (Nhận lãi) |
+| **AERO** | **-54.1%** | -0.0062% | $0.38 | $793,605 | 🔵 LONG PERP (Nhận lãi) |
+| **XTEN** | **+32.7%** | +0.0037% | $0.18 | $6,504,039 | 🟢 SHORT PERP (Nhận lãi) |
+| **MEME** | **-28.8%** | -0.0033% | $0.00 | $458,543 | 🔵 LONG PERP (Nhận lãi) |
+| **TRUMP** | **-24.9%** | -0.0028% | $0.79 | $4,366,217 | 🔵 LONG PERP (Nhận lãi) |
 
 
 ---
 
 # SOLANA & BASE REAL-TIME ALPHA RADAR 🛰️
-*Cập nhật tự động lúc 2026-12-18 21:27:46 - Heo đi bộ Radar*
+*Cập nhật tự động lúc 2026-12-19 03:16:39 - Heo đi bộ Radar*
 
 | Mạng | Cặp Giao Dịch | Giá USD | Biến động 1h | Vol 1h | Vol 24h | Thanh khoản |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **SOLANA** | [SOLANA/USDC](https://dexscreener.com/solana/2qre5czfojwi3ladzjfw1txwmzebhxxssgc1wgskgmy5) | $0.0322 | 🔴 0.0% | $36,000 | $828,129 | $32,128,392 |
-| **SOLANA** | [SOLANA/USDC](https://dexscreener.com/solana/cojh6ch1xax8ikei2km6c8cxfuyqgjrudcsu7ayuwta1) | $56.3100 | 🔴 0.0% | $33 | $944,178 | $1,182,373,366 |
-| **SOLANA** | [SOL/USDC](https://dexscreener.com/solana/eocz7h8fzvbhiwg9exzzqgn6nia3msn1rs3ugyadf1zi) | $104.3500 | 🔴 0.0% | $8 | $80,656 | $2,191,050,015 |
-| **SOLANA** | [SOL/USDC](https://dexscreener.com/solana/7dyvdkbhq5zgejnhvbbdnvhbfojegrf46egedaoht6hu) | $76.0640 | 🔴 0.0% | $0 | $79,242 | $1,597,167,503 |
-| **SOLANA** | [SOL/USDC](https://dexscreener.com/solana/fqqkcjycqgmpk67yonsvhfwqkeb3bguugkxe3fbr7pzk) | $77.4900 | 🔴 0.0% | $0 | $79,238 | $1,627,150,130 |
-| **BASE** | [ETH/USDC](https://dexscreener.com/base/0x96d4b53a38337a5733179751781178a2613306063c511b78cd02684739288c0a) | $1,494.7000 | 🔴 -0.21% | $3,654 | $218,434 | $171,250 |
+| **SOLANA** | [SOLANA/USDC](https://dexscreener.com/solana/2qre5czfojwi3ladzjfw1txwmzebhxxssgc1wgskgmy5) | $0.0322 | 🔴 0.0% | $36,000 | $828,132 | $32,128,411 |
+| **SOLANA** | [SOLANA/USDC](https://dexscreener.com/solana/cojh6ch1xax8ikei2km6c8cxfuyqgjrudcsu7ayuwta1) | $56.3100 | 🔴 0.0% | $33 | $872,217 | $1,182,373,142 |
+| **SOLANA** | [SOL/USDC](https://dexscreener.com/solana/eocz7h8fzvbhiwg9exzzqgn6nia3msn1rs3ugyadf1zi) | $104.3500 | 🔴 0.0% | $0 | $115,663 | $2,191,050,019 |
+| **SOLANA** | [SOL/USDC](https://dexscreener.com/solana/7dyvdkbhq5zgejnhvbbdnvhbfojegrf46egedaoht6hu) | $76.0640 | 🔴 0.0% | $0 | $114,242 | $1,597,167,507 |
+| **SOLANA** | [SOL/USDC](https://dexscreener.com/solana/fqqkcjycqgmpk67yonsvhfwqkeb3bguugkxe3fbr7pzk) | $77.4900 | 🔴 0.0% | $0 | $114,237 | $1,627,150,133 |
+| **BASE** | [ETH/USDC](https://dexscreener.com/base/0x96d4b53a38337a5733179751781178a2613306063c511b78cd02684739288c0a) | $1,554.8400 | 🔴 -0.65% | $2,555 | $228,434 | $176,894 |
 
 
 ---
