@@ -5,33 +5,33 @@
 ---
 
 # HYPERLIQUID REAL-TIME FUNDING YIELD REPORT ⚡
-*Cập nhật tự động lúc 2026-12-26 21:15:11 - Heo đi bộ Quant Engine*
+*Cập nhật tự động lúc 2026-12-27 03:38:28 - Heo đi bộ Quant Engine*
 
 | Tài sản | APR Hàng Năm | Lãi Giờ (Hourly) | Giá Oracle | Volume 24h | Chiến lược Thu Tiền |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **INIT** | **-4380.0%** | -0.5000% | $0.26 | $7,764,087 | 🔵 LONG PERP (Nhận lãi) |
-| **MOVE** | **-2454.9%** | -0.2802% | $0.00 | $3,548,021 | 🔵 LONG PERP (Nhận lãi) |
-| **ME** | **-1545.1%** | -0.1764% | $0.03 | $1,172,683 | 🔵 LONG PERP (Nhận lãi) |
-| **RUNE** | **-547.9%** | -0.0625% | $0.48 | $432,568 | 🔵 LONG PERP (Nhận lãi) |
-| **XTEN** | **+350.0%** | +0.0400% | $0.17 | $244,157 | 🟢 SHORT PERP (Nhận lãi) |
-| **DYM** | **-301.4%** | -0.0344% | $0.01 | $920,571 | 🔵 LONG PERP (Nhận lãi) |
-| **WLFI** | **-108.4%** | -0.0124% | $0.01 | $842,578 | 🔵 LONG PERP (Nhận lãi) |
-| **TRUMP** | **-81.1%** | -0.0093% | $0.75 | $909,783 | 🔵 LONG PERP (Nhận lãi) |
-| **kPEPE** | **-72.6%** | -0.0083% | $0.00 | $4,267,775 | 🔵 LONG PERP (Nhận lãi) |
-| **SUPER** | **-58.8%** | -0.0067% | $0.10 | $243,844 | 🔵 LONG PERP (Nhận lãi) |
+| **BIGTIME** | **-4380.0%** | -0.5000% | $0.01 | $1,702,321 | 🔵 LONG PERP (Nhận lãi) |
+| **INIT** | **-4380.0%** | -0.5000% | $0.26 | $8,322,439 | 🔵 LONG PERP (Nhận lãi) |
+| **DYM** | **-964.3%** | -0.1101% | $0.01 | $1,027,938 | 🔵 LONG PERP (Nhận lãi) |
+| **MOVE** | **-943.5%** | -0.1077% | $0.00 | $3,436,380 | 🔵 LONG PERP (Nhận lãi) |
+| **ME** | **-443.6%** | -0.0506% | $0.03 | $1,237,389 | 🔵 LONG PERP (Nhận lãi) |
+| **RUNE** | **-389.5%** | -0.0445% | $0.49 | $591,641 | 🔵 LONG PERP (Nhận lãi) |
+| **WLFI** | **-162.2%** | -0.0185% | $0.01 | $744,512 | 🔵 LONG PERP (Nhận lãi) |
+| **MNT** | **-115.3%** | -0.0132% | $0.19 | $263,972 | 🔵 LONG PERP (Nhận lãi) |
+| **USELESS** | **+91.8%** | +0.0105% | $0.13 | $2,223,679 | 🟢 SHORT PERP (Nhận lãi) |
+| **WLD** | **-62.8%** | -0.0072% | $0.25 | $5,841,197 | 🔵 LONG PERP (Nhận lãi) |
 
 
 ---
 
 # SOLANA & BASE REAL-TIME ALPHA RADAR 🛰️
-*Cập nhật tự động lúc 2026-12-26 21:15:11 - Heo đi bộ Radar*
+*Cập nhật tự động lúc 2026-12-27 03:38:28 - Heo đi bộ Radar*
 
 | Mạng | Cặp Giao Dịch | Giá USD | Biến động 1h | Vol 1h | Vol 24h | Thanh khoản |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **SOLANA** | [SOLANA/USDC](https://dexscreener.com/solana/cojh6ch1xax8ikei2km6c8cxfuyqgjrudcsu7ayuwta1) | $56.3100 | 🔴 0.0% | $40,249 | $1,215,208 | $1,182,373,194 |
-| **SOLANA** | [SOL/USDC](https://dexscreener.com/solana/eocz7h8fzvbhiwg9exzzqgn6nia3msn1rs3ugyadf1zi) | $104.3500 | 🔴 0.0% | $9 | $59,641 | $2,191,049,965 |
-| **SOLANA** | [SOL/USDC](https://dexscreener.com/solana/fqqkcjycqgmpk67yonsvhfwqkeb3bguugkxe3fbr7pzk) | $77.4900 | 🔴 0.0% | $0 | $84,596 | $1,627,150,097 |
-| **SOLANA** | [SOL/USDC](https://dexscreener.com/solana/7dyvdkbhq5zgejnhvbbdnvhbfojegrf46egedaoht6hu) | $76.0640 | 🔴 0.0% | $0 | $84,632 | $1,597,167,470 |
+| **SOLANA** | [SOL/USDC](https://dexscreener.com/solana/7dyvdkbhq5zgejnhvbbdnvhbfojegrf46egedaoht6hu) | $76.0640 | 🔴 0.0% | $46,798 | $106,430 | $1,597,167,475 |
+| **SOLANA** | [SOLANA/USDC](https://dexscreener.com/solana/cojh6ch1xax8ikei2km6c8cxfuyqgjrudcsu7ayuwta1) | $56.3100 | 🔴 0.0% | $27 | $1,210,210 | $1,182,373,227 |
+| **SOLANA** | [SOL/USDC](https://dexscreener.com/solana/eocz7h8fzvbhiwg9exzzqgn6nia3msn1rs3ugyadf1zi) | $104.3500 | 🔴 0.0% | $0 | $87,039 | $2,191,049,970 |
+| **SOLANA** | [SOL/USDC](https://dexscreener.com/solana/fqqkcjycqgmpk67yonsvhfwqkeb3bguugkxe3fbr7pzk) | $77.4900 | 🔴 0.0% | $0 | $59,597 | $1,627,150,097 |
 
 
 ---
